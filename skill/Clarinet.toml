@@ -1,0 +1,11 @@
+[project]
+name = "skill"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.badge]
+path = "contracts/badge.clar"
+depends_on = []
